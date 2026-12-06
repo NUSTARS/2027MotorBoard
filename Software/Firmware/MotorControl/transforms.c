@@ -1,6 +1,4 @@
-
 #include "transforms.h"
-
 #include <math.h>
 
 ClarkeTransform clarke_transform(float a, float b, float c) {
